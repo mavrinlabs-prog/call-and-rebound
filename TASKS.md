@@ -16,7 +16,8 @@
 - [ ] Not tested: Safari/Firefox, a real person playing by ear
 
 ## Mitran's build (from GAME_DESIGN.md)
-- [ ] GitHub repo (public, MIT) + itch.io draft page
+- [x] GitHub repo (public, MIT): github.com/mavrinlabs-prog/call-and-rebound, 10 commits on main (Dec 3); AI mock kept on local branch practice-mock
+- [ ] itch.io page: zips ready in dist/; waiting on itch.io sign-in and which build to upload
 - [ ] Record sounds, photograph objects, handwrite labels
 - [ ] BeepBox loop at 100 BPM (+ 3 stems for level 5)
 - [ ] Levels 1–2 + comeback meter + R restart (Thu night)
